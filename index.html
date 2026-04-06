@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="zh-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unaging Care | 醫美術前術後 · 專業保養</title>
+  <meta name="description" content="Unaging Care — 醫美術前術後專業保養。科學修護，精準呵護每一寸肌膚。" />
+  <link rel="canonical" href="https://care.unag.ing" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;600;900&family=Noto+Sans+TC:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;1,700&family=Inter:wght@300;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#111125", "surface-dim": "#111125", "surface-bright": "#37374d",
+            "surface-container-lowest": "#0c0c1f", "surface-container-low": "#1a1a2e",
+            "surface-container": "#1e1e32", "surface-container-high": "#28283d",
+            "surface-container-highest": "#333348", "background": "#111125",
+            "on-surface": "#e2e0fc", "on-background": "#e2e0fc",
+            "on-surface-variant": "#c8c5cd", "primary": "#e4c285",
+            "on-primary": "#412d00", "primary-container": "#271a00",
+            "secondary": "#d6c3b3", "outline": "#929097", "outline-variant": "#47464c",
+          },
+          fontFamily: {
+            serif: ["Noto Serif TC", "serif"],
+            sans: ["Noto Sans TC", "Inter", "sans-serif"],
+            accent: ["Playfair Display", "serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: "FILL" 0, "wght" 200, "GRAD" 0, "opsz" 24; vertical-align: middle; }
+    .shimmer-bg { background: linear-gradient(135deg, #e4c285 0%, #9d8049 100%); }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    body { background-color: #111125; }
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-sans selection:bg-primary/30">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-xl transition-all duration-500">
+  <div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-[1920px] mx-auto">
+    <a href="#" class="flex items-center gap-3">
+      <span class="text-2xl font-serif tracking-[0.15em] text-primary">Unaging</span>
+      <span class="text-xs tracking-[0.3em] text-on-surface-variant/60 uppercase hidden sm:inline">Care</span>
+    </a>
+    <div class="hidden md:flex items-center gap-10 font-serif font-light tracking-widest text-sm">
+      <a href="#services" class="text-on-surface/70 hover:text-primary transition-colors">療程服務</a>
+      <a href="#products" class="text-on-surface/70 hover:text-primary transition-colors">精選產品</a>
+      <a href="#about" class="text-on-surface/70 hover:text-primary transition-colors">關於我們</a>
+      <a href="#booking" class="text-on-surface/70 hover:text-primary transition-colors">預約諮詢</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="#booking" class="hidden md:inline-block shimmer-bg text-on-primary px-6 py-2.5 text-xs tracking-widest font-bold rounded-sm hover:opacity-90 transition-all">立即預約</a>
+      <button id="mobile-menu-btn" class="md:hidden text-primary"><span class="material-symbols-outlined text-2xl">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden hidden bg-background/95 backdrop-blur-xl border-t border-primary/10 px-6 py-6 space-y-4">
+    <a href="#services" class="block text-on-surface/80 hover:text-primary font-serif tracking-widest text-sm py-2">療程服務</a>
+    <a href="#products" class="block text-on-surface/80 hover:text-primary font-serif tracking-widest text-sm py-2">精選產品</a>
+    <a href="#about" class="block text-on-surface/80 hover:text-primary font-serif tracking-widest text-sm py-2">關於我們</a>
+    <a href="#booking" class="block text-on-surface/80 hover:text-primary font-serif tracking-widest text-sm py-2">預約諮詢</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+  <div class="absolute inset-0 z-0">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBur_aqKLvzSwQm7bvf_3Ww5aNvTx9o_NGw_-1CLTZVpYasgjLi9kNrUv8OuLELcclav8tFXIWjlJDyF_n5NTeBx0vy6gsgF3LCMAbQLLj_HRUbgltMaHLEeqsbJdHOzUWjbOFYiSm7qupQNOvVs62cX1QyooGBGFgowL_P8LKkSCMDlsMyoZ73FE_lZfEA1Aks7F3TWi3vhL5eGMBueH5RWZcjXZTprmAElpQMfAKm21rqROqALC-HxkQKKvI5zvy9OrkEuHu7RiK6" alt="Luxury spa interior" class="w-full h-full object-cover scale-105" />
+    <div class="absolute inset-0 bg-background/60 backdrop-brightness-50"></div>
+  </div>
+  <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+    <p class="text-primary tracking-[0.4em] text-xs uppercase mb-6 font-semibold">Medical Aesthetic Skincare</p>
+    <h1 class="font-serif text-5xl md:text-8xl text-on-surface mb-6 leading-tight tracking-tight">
+      科學修護<br /><span class="italic font-accent text-secondary text-4xl md:text-6xl">Precision Care</span>
+    </h1>
+    <p class="text-on-surface-variant text-lg md:text-xl font-light mb-12 max-w-2xl mx-auto leading-relaxed">
+      醫美術前準備、術後修護、日常精準保養 —<br class="hidden md:block" />
+      以實證為基礎，為您的肌膚提供最專業的照護。
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#booking" class="shimmer-bg text-on-primary px-10 py-4 rounded-sm tracking-[0.2em] font-bold text-sm w-full sm:w-auto hover:opacity-90 transition-all">預約專屬諮詢</a>
+      <a href="#services" class="border border-primary/20 text-primary px-10 py-4 rounded-sm tracking-[0.2em] font-bold text-sm w-full sm:w-auto hover:bg-primary/5 transition-all">探索療程</a>
+    </div>
+  </div>
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 opacity-40 animate-bounce">
+    <span class="text-[10px] tracking-[0.5em] uppercase text-primary">Scroll</span>
+    <div class="w-[1px] h-10 bg-gradient-to-b from-primary to-transparent"></div>
+  </div>
+</header>
+
+<main>
+
+<!-- Services -->
+<section id="services" class="py-24 md:py-32 px-6 md:px-12 bg-surface-container-lowest">
+  <div class="max-w-7xl mx-auto">
+    <div class="mb-16 md:mb-20 fade-up">
+      <span class="text-primary text-xs tracking-[0.3em] font-bold uppercase mb-4 block">Our Expertise</span>
+      <h2 class="text-3xl md:text-5xl font-serif leading-tight">術前準備 · 術後修護<br />精準保養三階段</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Pre-Treatment -->
+      <div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 fade-up">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBql9qXuONp7btpjp9u_ZlXLcuFtpZHMLXE8IDlY-nZBjuv_M2I6wWuEE5mlH3zML5TgIq4kbI0GQ3nzsNlvRDNlsB052wmYLchxYCfwY1d4I0P7oJlTigUBuY1Wwitg6SHroTbR5VdMNWBai0y3tmP0Y2A88hjzYTlMbgdiC3zpkXBxs8Z_zyGiz9HuXzW6MSCSaAepdl-xMjUd4LrfqFHYJTr2io0Nf4BzYZtOauA5H_3Bt6X8mRoLmfxkJnwGypmf_dqrm5LDJYh" alt="Pre-treatment care" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100" />
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 p-8 md:p-10 w-full">
+          <span class="text-[10px] text-primary tracking-[0.3em] uppercase mb-2 block">Pre-Treatment</span>
+          <h3 class="text-2xl font-serif mb-4">術前膚質準備</h3>
+          <p class="text-on-surface-variant text-sm font-light opacity-0 group-hover:opacity-100 transition-opacity duration-700 leading-relaxed">強化肌膚屏障、調理膚質狀態，為即將到來的醫美療程打好基礎，提升術後效果。</p>
+        </div>
+      </div>
+      <!-- Post-Treatment -->
+      <div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 fade-up">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCusg_9xwgYucwifLc-GrTEtxdR1CV9ym9L9nZplMulch7XMLm0vcg9OvEl30PXUlJ_xGU11KbpwiQrbMFEU2ky9fmH-F7WIGi78EH2BRNEDvIEt0ZMdbd8wJumaWS-WydtrqzZPByLYOC608m69EzV50_hUKXsO9vbyo_69avQJ1XbR5KYpUc2ImWzZYhzsYTCVlVvd4LeFujNb1M3oUXcBaL5g5DYB6JRC-zj-0LF6ziW-dHybpoa6GxxfHBKSNAwTefuc9o8reFV" alt="Post-treatment repair" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100" />
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 p-8 md:p-10 w-full">
+          <span class="text-[10px] text-primary tracking-[0.3em] uppercase mb-2 block">Post-Treatment</span>
+          <h3 class="text-2xl font-serif mb-4">術後專業修護</h3>
+          <p class="text-on-surface-variant text-sm font-light opacity-0 group-hover:opacity-100 transition-opacity duration-700 leading-relaxed">針對雷射、微整後的敏感肌膚，提供鎮定舒緩、屏障修復與深度保濕，縮短恢復期。</p>
+        </div>
+      </div>
+      <!-- Daily -->
+      <div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container-low transition-all duration-700 hover:-translate-y-2 fade-up">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU9xOJZjXtxefw7CArucLlS0nfMH5hcEmNUxsKWR-ltlOYSR_4h4CKuKD_vfV9zlWaQSMpqqdy6uj7dB5c57hmEkoefBV1Ma8d_rshmHUvGnEm8q_9LXgUFI3hrZ8QiZLT_hfpEAI3r79eq6rRF4JsxtLu6SvUi67A2O6eLxx1DBvVoDrgDTtn-xHNJI-YBKJK6PHNBG39eeER6Dp8sYt132ooo2GhjvAdD5D1Vv7kCzD70SWMGIJwcKjviCdgUSts9qlSt238nAQa" alt="Advanced skincare technology" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100" />
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 p-8 md:p-10 w-full">
+          <span class="text-[10px] text-primary tracking-[0.3em] uppercase mb-2 block">Daily Routine</span>
+          <h3 class="text-2xl font-serif mb-4">精準日常保養</h3>
+          <p class="text-on-surface-variant text-sm font-light opacity-0 group-hover:opacity-100 transition-opacity duration-700 leading-relaxed">依據膚質分析量身定制保養方案，搭配高效能成分，維持最佳肌膚狀態。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="py-24 md:py-32 bg-surface-container-low overflow-hidden">
+  <div class="max-w-[1920px] mx-auto pl-6 md:pl-24">
+    <div class="flex items-baseline justify-between pr-6 md:pr-24 mb-16 fade-up">
+      <div>
+        <span class="text-primary text-xs tracking-[0.3em] font-bold uppercase mb-4 block">Curated Selection</span>
+        <h2 class="text-3xl md:text-4xl font-serif">精選產品系列</h2>
+      </div>
+    </div>
+    <div class="flex gap-6 md:gap-8 overflow-x-auto hide-scrollbar pb-12 snap-x snap-mandatory">
+      <div class="min-w-[280px] md:min-w-[380px] bg-surface-container rounded-xl group cursor-pointer snap-start flex-shrink-0">
+        <div class="aspect-square overflow-hidden rounded-t-xl"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCks-OfprErsqcLDpsx4bU3sDKNRBMa_OrccjlqGKquW-GW578OFad0x6DsR2JF8kYZAxMOok46U77o24cwGcIftw2xFbhU6pZGdZVSQvAqFuEMq88AT_cmjIPKCdrYm0Q723xDfXEU5IxGEM3881q5Ccx1JmsiBf09nnzkgXvL_RUOMNGxZULuJ6G0NJV2TwsddTBqlPOnbNxNPZB3ttCnfkSJZ92OaZG6Kw-CLmvrHfvTr-rkTngvzpvU-CkDVO0CFMhCtrcfeMjn" alt="賦活修護精華" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /></div>
+        <div class="p-6"><p class="text-[10px] tracking-widest text-primary mb-2 uppercase">Repair Series</p><h3 class="text-lg font-serif mb-2">賦活修護精華</h3><p class="text-primary font-accent text-xl">NT$ 3,800</p></div>
+      </div>
+      <div class="min-w-[280px] md:min-w-[380px] bg-surface-container rounded-xl group cursor-pointer snap-start flex-shrink-0">
+        <div class="aspect-square overflow-hidden rounded-t-xl"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNEMYAeshTgDARoaYN7slvdDsNCwZ_WBEdyTnJVOWHvaceSP-1WoBGSSSb6EhfYWfJY54L1MpFvggkjHrUU4GvO2SSX1Q4lLHo-wP-ComPTbgPA_Q08XbC5E8j4FbpncXEmeSyGMV2J2CrP0KknzUMweUia7rtp_3ocy6UNFh7wk2nkA8GhUNG4Je6q67ETSo-jUFIavzHrqiq0Uwe4ic8RmW8FtmyoewYgJxyxrVIlL_FoV7Mc0We5J1zj4WRIjcxSDgeUpS5wcgD" alt="術後鎮靜修護霜" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /></div>
+        <div class="p-6"><p class="text-[10px] tracking-widest text-primary mb-2 uppercase">Post-Care</p><h3 class="text-lg font-serif mb-2">術後鎮靜修護霜</h3><p class="text-primary font-accent text-xl">NT$ 2,600</p></div>
+      </div>
+      <div class="min-w-[280px] md:min-w-[380px] bg-surface-container rounded-xl group cursor-pointer snap-start flex-shrink-0">
+        <div class="aspect-square overflow-hidden rounded-t-xl"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqO5-u1x5CJbSSGpZkl9QYZO6kfSAnLvKFHu0supYPx7nYgJ9bv6frMxL2IzOBKb3-p40KEHV4Ar5dXnestl2Dhwca2uACWPuALOX28OMW7noaItg_zIBt8upF57r3_By6DGeokRc7ekxdbvwoa67MQBOrRvRQwth0JeWkr8_bscotlpTIOla1kZA33IZew03LO8OWYrxTDt4gqigsjXuKA6n6Aq5-GdFetbnS3jjZt2HtCkN-3P0T59kjyx02VeNzt-6RB5AIaj1U" alt="極光淨化潔顏乳" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /></div>
+        <div class="p-6"><p class="text-[10px] tracking-widest text-primary mb-2 uppercase">Daily Cleanse</p><h3 class="text-lg font-serif mb-2">極光淨化潔顏乳</h3><p class="text-primary font-accent text-xl">NT$ 1,800</p></div>
+      </div>
+      <div class="min-w-[280px] md:min-w-[380px] bg-surface-container rounded-xl group cursor-pointer snap-start flex-shrink-0">
+        <div class="aspect-square overflow-hidden rounded-t-xl"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpEwuM6KeCbuElGkuut8VR1XBO0rMufYmiS9tYcKggj4CziemTk5AUTVucUwhLUOXbyT8sCk4iaxyAQA0hYQqmrg7frSlzCB7swDXJrLGfETSuUbqPiDCwJq2F0sDeatS7MhQmzXIkPDcE1bWUcJ3HXCgE-JTt8zaWthThlLOYuQbUuEcuALSELA5iJIW8oz9GqSwNl6fxTbjN7lKvq5x2lB9heTDLx8y4hWsYTvl4mwmOdfVSweEpFbauxSroNcr9yDC0ZzLgdZHT" alt="玫瑰修護精油" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" /></div>
+        <div class="p-6"><p class="text-[10px] tracking-widest text-primary mb-2 uppercase">Luxury Oil</p><h3 class="text-lg font-serif mb-2">玫瑰修護精油</h3><p class="text-primary font-accent text-xl">NT$ 4,200</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-24 md:py-32 bg-surface overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24 items-center">
+    <div class="relative order-2 md:order-1 fade-up">
+      <div class="absolute -inset-4 border border-primary/10 -z-10 translate-x-6 translate-y-6 hidden md:block"></div>
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIsmYOg05cOgEw7-y-Pb9L_UA5PKytw3QOCifMygBf785Ikdlx6pUc66QngCx8rYFBqbjPmb9FLs2lZ3auBbLgBONPKGyoog3YWVLic5kcBz-NDHOCCvlFlAJXXmlm_xPbct1LLKIBA-dv31Nnn_yvSymyFsZVq_pW5VGFZY3XF_0fEuhOQiCJBYHIcW6EVzWTHEf4QaFNb6Gq3BEGyDdpTou0hekNlLcuKqS_w3eFJUCjuNCohm9LkUPOQW-wFKL4DmwzvjNKW-A_" alt="Unaging Care space" class="w-full rounded-sm aspect-[4/5] object-cover" />
+    </div>
+    <div class="order-1 md:order-2 fade-up">
+      <span class="text-primary text-xs tracking-[0.4em] font-bold uppercase mb-6 block">About Us</span>
+      <h2 class="text-3xl md:text-5xl font-serif leading-tight mb-8">以科學為根基<br /><span class="italic font-accent text-secondary">以溫柔為實踐</span></h2>
+      <div class="space-y-6 text-on-surface-variant leading-relaxed font-light text-base md:text-lg">
+        <p>Unaging Care 是 Unaging 旗下專注於醫美術前術後保養的品牌。我們深信，好的醫美成效不只取決於療程本身，更在於術前的準備與術後的照護。</p>
+        <p>結合皮膚科學實證與高端保養品的精緻體驗，我們為每位客人量身打造完整的護膚旅程 — 從第一次諮詢到長期的肌膚管理，全程陪伴。</p>
+      </div>
+      <div class="mt-10 pt-10 border-t border-primary/10">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-[1px] bg-primary"></div>
+          <p class="font-accent italic text-primary text-sm">A subsidiary of Unaging</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-24 md:py-32 bg-surface-container-lowest relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low/30 skew-x-12 -z-10"></div>
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <span class="material-symbols-outlined text-primary/30 text-7xl mb-8">format_quote</span>
+    <p class="text-xl md:text-3xl font-serif italic leading-relaxed mb-12">「術後第二天就能明顯感受到肌膚的穩定度提升了。比起之前自己亂保養，Unaging Care 的療程讓恢復期縮短了很多，紅腫退得很快。」</p>
+    <div class="flex items-center justify-center gap-4">
+      <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center border border-primary/20">
+        <span class="text-[10px] text-primary">C</span>
+      </div>
+      <div class="text-left">
+        <p class="font-bold text-sm tracking-widest">陳小姐</p>
+        <p class="text-primary text-[10px] uppercase tracking-[0.2em]">雷射術後修護客戶</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section id="booking" class="py-24 md:py-32 bg-surface">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24">
+    <div class="fade-up">
+      <span class="text-primary text-xs tracking-[0.4em] font-bold uppercase mb-6 block">Reservation</span>
+      <h2 class="text-3xl md:text-5xl font-serif leading-tight mb-12">預約您的<br />專屬諮詢</h2>
+      <form class="space-y-10" onsubmit="return false;">
+        <div class="group">
+          <label class="text-[10px] tracking-[0.3em] uppercase text-on-surface-variant/60 block mb-2">Name</label>
+          <input type="text" placeholder="姓名" class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary transition-all placeholder:text-on-surface-variant/40 text-on-surface" />
+        </div>
+        <div class="group">
+          <label class="text-[10px] tracking-[0.3em] uppercase text-on-surface-variant/60 block mb-2">Phone</label>
+          <input type="tel" placeholder="聯絡電話" class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary transition-all placeholder:text-on-surface-variant/40 text-on-surface" />
+        </div>
+        <div class="group">
+          <label class="text-[10px] tracking-[0.3em] uppercase text-on-surface-variant/60 block mb-2">Service</label>
+          <select class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary text-on-surface-variant/80">
+            <option class="bg-background">選擇感興趣的服務</option>
+            <option class="bg-background">術前膚質準備</option>
+            <option class="bg-background">術後專業修護</option>
+            <option class="bg-background">精準日常保養</option>
+            <option class="bg-background">產品選購諮詢</option>
+          </select>
+        </div>
+        <div class="group">
+          <label class="text-[10px] tracking-[0.3em] uppercase text-on-surface-variant/60 block mb-2">Message</label>
+          <textarea rows="3" placeholder="備註或特殊需求" class="w-full bg-transparent border-0 border-b border-outline-variant py-4 px-0 focus:ring-0 focus:border-primary transition-all placeholder:text-on-surface-variant/40 text-on-surface resize-none"></textarea>
+        </div>
+        <button type="submit" class="w-full shimmer-bg text-on-primary py-5 rounded-sm tracking-[0.4em] font-bold text-sm uppercase hover:opacity-90 transition-all">送出預約</button>
+      </form>
+    </div>
+    <div class="space-y-8 fade-up">
+      <!-- LINE -->
+      <div class="bg-surface-container-low p-8 rounded-xl border border-primary/10">
+        <h3 class="text-lg font-serif mb-4 flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary">chat_bubble</span>即時諮詢
+        </h3>
+        <p class="text-sm text-on-surface-variant font-light mb-4">加入官方 LINE，獲取最新優惠與預約提醒</p>
+        <p class="text-primary font-bold tracking-widest text-sm">LINE ID: @unaging_care</p>
+      </div>
+      <!-- Hours -->
+      <div class="bg-surface-container-low p-8 rounded-xl border border-primary/10">
+        <h3 class="text-lg font-serif mb-4 flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary">schedule</span>營業時間
+        </h3>
+        <div class="text-sm text-on-surface-variant font-light space-y-2">
+          <p>週一 — 週五：11:00 - 20:00</p>
+          <p>週六：10:00 - 18:00</p>
+          <p>週日：預約制</p>
+        </div>
+      </div>
+      <!-- Contact -->
+      <div class="bg-surface-container-low p-8 rounded-xl border border-primary/10">
+        <h3 class="text-lg font-serif mb-4 flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary">location_on</span>門市資訊
+        </h3>
+        <div class="text-sm text-on-surface-variant font-light space-y-2">
+          <p>地址：即將公佈</p>
+          <p>電話：即將公佈</p>
+          <p>Email：care@unag.ing</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-primary/5">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-6 md:px-12 py-16 md:py-20 max-w-[1920px] mx-auto text-sm font-light text-on-surface-variant/70">
+    <div>
+      <div class="text-lg font-serif text-primary mb-4">Unaging Care</div>
+      <p class="leading-relaxed max-w-xs mb-6">醫美術前術後專業保養。以科學為基礎，為您的肌膚提供最精準的照護。</p>
+      <p class="text-[10px] tracking-widest uppercase text-on-surface-variant/40">A subsidiary of Unaging</p>
+    </div>
+    <div class="space-y-4">
+      <h4 class="text-primary text-[10px] tracking-[0.3em] uppercase font-bold">Explore</h4>
+      <nav class="flex flex-col gap-3">
+        <a href="#services" class="hover:text-primary transition-colors">療程服務</a>
+        <a href="#products" class="hover:text-primary transition-colors">精選產品</a>
+        <a href="#about" class="hover:text-primary transition-colors">關於我們</a>
+        <a href="#booking" class="hover:text-primary transition-colors">預約諮詢</a>
+      </nav>
+    </div>
+    <div class="space-y-4">
+      <h4 class="text-primary text-[10px] tracking-[0.3em] uppercase font-bold">Connect</h4>
+      <div class="space-y-2">
+        <p>LINE: @unaging_care</p>
+        <p>Email: care@unag.ing</p>
+        <p>Instagram: @unaging.care</p>
+      </div>
+    </div>
+  </div>
+  <div class="px-6 md:px-12 py-6 border-t border-primary/5 text-[10px] text-on-surface-variant/40 tracking-widest text-center">
+    &copy; 2026 Unaging Care. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Mobile Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full z-50 md:hidden p-4 bg-background/90 backdrop-blur-xl grid grid-cols-2 gap-3 border-t border-primary/10">
+  <a href="#" class="bg-surface-container-highest border border-primary/30 text-primary py-3.5 rounded-sm text-sm font-bold tracking-widest flex items-center justify-center gap-2">
+    <span class="material-symbols-outlined text-sm">chat</span>LINE 諮詢
+  </a>
+  <a href="#booking" class="shimmer-bg text-on-primary py-3.5 rounded-sm text-sm font-bold tracking-widest flex items-center justify-center gap-2">
+    <span class="material-symbols-outlined text-sm">calendar_today</span>立即預約
+  </a>
+</div>
+
+<!-- Scripts -->
+<script>
+  // Mobile menu toggle
+  document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+    document.getElementById('mobile-menu')?.classList.toggle('hidden');
+  });
+  // Close mobile menu on link click
+  document.querySelectorAll('#mobile-menu a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('mobile-menu')?.classList.add('hidden'));
+  });
+  // Navbar bg on scroll
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 80) {
+      nav?.classList.add('bg-background/95');
+    } else {
+      nav?.classList.remove('bg-background/95');
+    }
+  });
+  // Fade-up on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
